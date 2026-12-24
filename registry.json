@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "io.github.profile_palash.langplayer.ytdlp",
+      "name": "YouTube",
+      "help": "Open YouTube links in LangPlayer.",
+      "author": "Palash",
+      "kind": "plugin",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-yt/main/latest.json"
+    },
+    {
+      "id": "whisper",
+      "name": "Make subtitles from speech",
+      "help": "Create subtitles on this computer when a video has none.",
+      "author": "Palash",
+      "kind": "plugin",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-whisper/main/latest.json"
+    },
+    {
+      "id": "es",
+      "name": "Spanish dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/es/latest.json"
+    }
+  ]
+}
