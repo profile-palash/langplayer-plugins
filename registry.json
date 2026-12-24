@@ -27,6 +27,78 @@
       "kind": "dictionary",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/es/latest.json"
+    },
+    {
+      "id": "en",
+      "name": "English dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/en/latest.json"
+    },
+    {
+      "id": "bn",
+      "name": "Bangla dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/bn/latest.json"
+    },
+    {
+      "id": "hi",
+      "name": "Hindi dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/hi/latest.json"
+    },
+    {
+      "id": "ur",
+      "name": "Urdu dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ur/latest.json"
+    },
+    {
+      "id": "ja",
+      "name": "Japanese dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ja/latest.json"
+    },
+    {
+      "id": "de",
+      "name": "German dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/de/latest.json"
+    },
+    {
+      "id": "zh",
+      "name": "Chinese dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/zh/latest.json"
+    },
+    {
+      "id": "ar",
+      "name": "Arabic dictionary (offline)",
+      "help": "Word meanings without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ar/latest.json"
     }
   ]
 }
