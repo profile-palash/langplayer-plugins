@@ -38,6 +38,16 @@
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-piper/main/latest.json"
     },
     {
+      "id": "translate-online",
+      "name": "Online translation",
+      "help": "Translate words and subtitle lines online. The word or line is sent online to translate it.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "translate",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate/main/latest.json"
+    },
+    {
       "id": "es",
       "name": "Spanish dictionary (offline)",
       "help": "Word meanings without internet.",
