@@ -34,6 +34,7 @@
         "bn",
         "ur"
       ],
+      "minAppVersion": "0.1.10",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-piper/main/latest.json"
     },
@@ -44,6 +45,7 @@
       "author": "Palash",
       "kind": "plugin",
       "type": "translate",
+      "minAppVersion": "0.1.10",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate/main/latest.json"
     },
@@ -147,6 +149,7 @@
         "ja",
         "zh"
       ],
+      "minAppVersion": "0.1.10",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate-offline/main/latest.json"
     },
@@ -157,6 +160,7 @@
       "author": "Palash",
       "kind": "plugin",
       "type": "context",
+      "minAppVersion": "0.1.10",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-context/main/latest.json"
     }
