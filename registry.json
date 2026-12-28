@@ -127,6 +127,38 @@
       "kind": "dictionary",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ar/latest.json"
+    },
+    {
+      "id": "translate-offline",
+      "name": "Offline translation",
+      "help": "Translate words and subtitle lines on this computer, without internet. Setup downloads about 160-190 MB once (English and Bengali); other languages download when first used.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "translate",
+      "languages": [
+        "en",
+        "bn",
+        "es",
+        "hi",
+        "ur",
+        "ar",
+        "de",
+        "fr",
+        "ja",
+        "zh"
+      ],
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate-offline/main/latest.json"
+    },
+    {
+      "id": "context-ai",
+      "name": "Context AI",
+      "help": "Explain a word in its subtitle lines using an outside AI API.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "context",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-context/main/latest.json"
     }
   ]
 }
