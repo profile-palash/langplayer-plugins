@@ -29,9 +29,13 @@ import urllib.request
 
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
-# Add-on types added after the v0.1.9 release; that app cannot load them.
-TYPES_NEEDING_MIN_APP_VERSION = {"voice", "translate", "context"}
-LAST_RELEASE_WITHOUT_THOSE_TYPES = (0, 1, 9)
+# Add-on type -> last released app version that cannot load it.
+TYPES_NEEDING_MIN_APP_VERSION = {
+    "voice": (0, 1, 9),
+    "translate": (0, 1, 9),
+    "context": (0, 1, 9),
+    "backup": (0, 1, 12),
+}
 
 
 def version_tuple(text):
@@ -59,16 +63,18 @@ def check_entry(entry):
     if min_app is not None and not VERSION_RE.match(str(min_app)):
         errors.append(f"{label}: minAppVersion must be x.y.z, got {min_app!r}")
         min_app = None
-    if entry.get("type") in TYPES_NEEDING_MIN_APP_VERSION:
+    last_without = TYPES_NEEDING_MIN_APP_VERSION.get(entry.get("type"))
+    if last_without is not None:
+        last_text = ".".join(str(part) for part in last_without)
         if min_app is None:
             errors.append(
                 f"{label}: type {entry['type']!r} needs minAppVersion "
-                "(v0.1.9 cannot load it)"
+                f"(v{last_text} cannot load it)"
             )
-        elif version_tuple(min_app) <= LAST_RELEASE_WITHOUT_THOSE_TYPES:
+        elif version_tuple(min_app) <= last_without:
             errors.append(
-                f"{label}: minAppVersion {min_app} must be newer than 0.1.9 "
-                "for this add-on type"
+                f"{label}: minAppVersion {min_app} must be newer than "
+                f"{last_text} for this add-on type"
             )
     return errors
 
