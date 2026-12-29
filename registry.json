@@ -160,7 +160,7 @@
       "author": "Palash",
       "kind": "plugin",
       "type": "context",
-      "minAppVersion": "0.1.10",
+      "minAppVersion": "0.1.13",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-context/main/latest.json"
     },
