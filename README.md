@@ -6,7 +6,7 @@ This list is what LangPlayer shows in Settings → Add-ons. It is not built into
 
 1. Publish your plugin in your own repo with a `latest.json` — see plugin authoring docs in the LangPlayer repo. It must contain either `downloadUrl` + `sha256`, or `downloads` per platform + `sha256s` with a hash for every platform. LangPlayer only verifies a package when a hash is present, so an add-on without hashes is rejected by the checks here.
 2. Open a pull request adding one entry to `registry.json`: id, name, help (one plain sentence), author, kind (`plugin` or `dictionary`), official: false, latestUrl.
-3. If your add-on needs a newer LangPlayer than some users have, add `minAppVersion` (for example `"0.1.10"`). Older app versions then do not offer it. Voice, translation and Context AI add-ons must set it: LangPlayer 0.1.9 cannot load those types, so their minimum is `0.1.10` (the first release after 0.1.9; any later version also counts).
+3. If your add-on needs a newer LangPlayer than some users have, add `minAppVersion` (for example `"0.1.10"`). Older app versions then do not offer it. Voice, translation and Context AI add-ons must set it: LangPlayer 0.1.9 cannot load those types, so their minimum is `0.1.10`. Backup add-ons must set `0.1.13`: LangPlayer 0.1.12 cannot load the backup contract.
 4. Checks must pass: valid shape, unique id, https latestUrl, a valid `minAppVersion` where required, and a reachable latest.json with a download and checksum for every platform.
 5. A maintainer reviews and merges. Users then see it in the app and install with one tap.
 
