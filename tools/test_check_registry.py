@@ -36,6 +36,14 @@ class EntryTest(unittest.TestCase):
             self.assertTrue(
                 check.check_entry(entry(type=type_, minAppVersion="0.1.9")))
 
+    def test_backup_and_game_types_need_newer_than_0_1_12(self):
+        for type_ in ("backup", "word-game"):
+            self.assertTrue(check.check_entry(entry(type=type_)), type_)
+            self.assertTrue(
+                check.check_entry(entry(type=type_, minAppVersion="0.1.12")))
+            self.assertEqual(
+                check.check_entry(entry(type=type_, minAppVersion="0.1.13")), [])
+
     def test_bad_min_app_version_rejected(self):
         self.assertTrue(check.check_entry(entry(minAppVersion="0.2")))
         self.assertTrue(check.check_entry(entry(minAppVersion="v0.2.0")))
