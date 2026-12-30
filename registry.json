@@ -218,6 +218,28 @@
       "minAppVersion": "0.1.13",
       "official": false,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-example/main/latest.json"
+    },
+    {
+      "id": "org.langplayer.theme.tokyo-night",
+      "name": "Tokyo Night theme",
+      "help": "Tokyo Night colours and JetBrains Mono font, including a translucent Glass variant. Colours and font only.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "theme",
+      "minAppVersion": "0.1.14",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-tokyo-night/main/latest.json"
+    },
+    {
+      "id": "org.langplayer.theme.catppuccin",
+      "name": "Catppuccin theme",
+      "help": "Catppuccin colours and Inter font, including a translucent Glass variant. Colours and font only.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "theme",
+      "minAppVersion": "0.1.14",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-catppuccin/main/latest.json"
     }
   ]
 }
