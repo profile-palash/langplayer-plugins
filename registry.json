@@ -261,6 +261,72 @@
       "minAppVersion": "0.1.14",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-opensubtitles/main/latest.json"
+    },
+    {
+      "id": "org.langplayer.dictionary.online",
+      "name": "Online dictionary",
+      "help": "Look up a word online when you click it in subtitles.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "dictionary",
+      "minAppVersion": "0.1.14",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-dictionary-online/main/latest.json"
+    },
+    {
+      "id": "org.langplayer.source.example",
+      "name": "Example Source (for add-on makers)",
+      "help": "Example video source add-on. Copy it to build a source add-on for one website.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "source",
+      "minAppVersion": "0.1.14",
+      "official": false,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-source-example/main/latest.json"
+    },
+    {
+      "id": "org.langplayer.subtitles.example",
+      "name": "Example Subtitles (for add-on makers)",
+      "help": "Example subtitle-search add-on. Copy it to build an add-on for one subtitle service.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "subtitle-search",
+      "minAppVersion": "0.1.14",
+      "official": false,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-subtitle-example/main/latest.json"
+    },
+    {
+      "id": "org.langplayer.backup.webdav.example",
+      "name": "Example WebDAV backup (for add-on makers)",
+      "help": "Example backup add-on that stores backups on a WebDAV server you choose. Copy it for another cloud service.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "backup",
+      "minAppVersion": "0.1.14",
+      "official": false,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-webdav-example/main/latest.json"
+    },
+    {
+      "id": "org.langplayer.ai.tutor.example",
+      "name": "AI Tutor (Example)",
+      "help": "Example AI tutor for chat, grammar and correction practice. Sample replies by default; bring your own key for a real service.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "ai-tutor",
+      "minAppVersion": "0.1.14",
+      "official": false,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-ai-tutor-example/main/latest.json"
+    },
+    {
+      "id": "org.langplayer.podcast.rss",
+      "name": "Podcast (RSS feed)",
+      "help": "Listen to one podcast from its RSS feed address.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "podcast",
+      "minAppVersion": "0.1.14",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-podcast-rss/main/latest.json"
     }
   ]
 }

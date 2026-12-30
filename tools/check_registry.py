@@ -37,6 +37,10 @@ TYPES_NEEDING_MIN_APP_VERSION = {
     "backup": (0, 1, 12),
     "word-game": (0, 1, 12),
     "theme": (0, 1, 13),
+    "subtitle-search": (0, 1, 13),
+    "dictionary": (0, 1, 13),
+    "ai-tutor": (0, 1, 13),
+    "podcast": (0, 1, 13),
 }
 
 
