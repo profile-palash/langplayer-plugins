@@ -44,6 +44,13 @@ class EntryTest(unittest.TestCase):
             self.assertEqual(
                 check.check_entry(entry(type=type_, minAppVersion="0.1.13")), [])
 
+    def test_theme_type_needs_newer_than_0_1_13(self):
+        self.assertTrue(check.check_entry(entry(type="theme")))
+        self.assertTrue(
+            check.check_entry(entry(type="theme", minAppVersion="0.1.13")))
+        self.assertEqual(
+            check.check_entry(entry(type="theme", minAppVersion="0.1.14")), [])
+
     def test_bad_min_app_version_rejected(self):
         self.assertTrue(check.check_entry(entry(minAppVersion="0.2")))
         self.assertTrue(check.check_entry(entry(minAppVersion="v0.2.0")))

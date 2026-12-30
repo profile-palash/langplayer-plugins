@@ -36,6 +36,7 @@ TYPES_NEEDING_MIN_APP_VERSION = {
     "context": (0, 1, 9),
     "backup": (0, 1, 12),
     "word-game": (0, 1, 12),
+    "theme": (0, 1, 13),
 }
 
 
