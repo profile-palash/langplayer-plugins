@@ -77,6 +77,16 @@
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/bn/latest.json"
     },
     {
+      "id": "en-bn",
+      "name": "English to Bangla dictionary (offline)",
+      "help": "English word meanings in Bangla, without internet.",
+      "author": "Palash",
+      "kind": "dictionary",
+      "official": true,
+      "minAppVersion": "0.1.14",
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/en-bn/latest.json"
+    },
+    {
       "id": "hi",
       "name": "Hindi dictionary (offline)",
       "help": "Word meanings without internet.",
