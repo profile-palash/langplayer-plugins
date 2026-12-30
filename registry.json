@@ -34,7 +34,7 @@
         "bn",
         "ur"
       ],
-      "minAppVersion": "0.1.10",
+      "minAppVersion": "0.1.15",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-piper/main/latest.json"
     },
@@ -265,11 +265,11 @@
     {
       "id": "org.langplayer.subtitles.opensubtitles",
       "name": "OpenSubtitles",
-      "help": "Find subtitles for a movie or TV show on OpenSubtitles and load one into the player.",
+      "help": "Find subtitles on OpenSubtitles. No key needed; downloads left today is shown in Installed plugins.",
       "author": "Palash",
       "kind": "plugin",
       "type": "subtitle-search",
-      "minAppVersion": "0.1.14",
+      "minAppVersion": "0.1.15",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-opensubtitles/main/latest.json"
     },
