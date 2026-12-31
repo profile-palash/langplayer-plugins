@@ -331,7 +331,7 @@
     {
       "id": "org.langplayer.podcast.rss",
       "name": "Podcast (RSS feed)",
-      "help": "Listen to one podcast from its RSS feed address.",
+      "help": "Common podcasts ready with one tap, plus your own RSS feed.",
       "author": "Palash",
       "kind": "plugin",
       "type": "podcast",
