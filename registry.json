@@ -41,11 +41,11 @@
     {
       "id": "translate-online",
       "name": "Online translation",
-      "help": "Translate words and subtitle lines online. The word or line is sent online to translate it.",
+      "help": "Translate words and subtitle lines online. Up to 10 subtitle lines can be sent together to Google in one request; a single word or line may use Google or MyMemory.",
       "author": "Palash",
       "kind": "plugin",
       "type": "translate",
-      "minAppVersion": "0.1.10",
+      "minAppVersion": "0.1.15",
       "official": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate/main/latest.json"
     },
