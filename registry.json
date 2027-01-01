@@ -849,7 +849,7 @@
     {
       "id": "org.langplayer.podcast.rss",
       "name": "Podcast (RSS feed)",
-      "help": "Common podcasts ready with one tap, plus your own RSS feed.",
+      "help": "Common podcasts ready with one tap, plus your own RSS feed. Search finds podcasts through Apple Podcasts; no key needed.",
       "author": "Palash",
       "kind": "plugin",
       "type": "podcast",
