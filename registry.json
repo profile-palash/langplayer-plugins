@@ -20,6 +20,17 @@
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-whisper/main/latest.json"
     },
     {
+      "id": "tinyasr",
+      "name": "Make subtitles (TinyASR)",
+      "help": "Create subtitles on this computer when a video has none. Each language is a small download, then it works without internet.",
+      "author": "Palash",
+      "kind": "plugin",
+      "type": "speech",
+      "minAppVersion": "0.1.17",
+      "official": true,
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-tinyasr/main/latest.json"
+    },
+    {
       "id": "piper",
       "name": "Read aloud voice (Piper)",
       "help": "Hear words and sentences in a natural voice, on this computer.",
