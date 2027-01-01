@@ -8,7 +8,36 @@
       "author": "Palash",
       "kind": "plugin",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-yt/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-yt/main/latest.json",
+      "type": "source",
+      "category": "Video sources",
+      "capabilities": [
+        "video-source",
+        "subtitle-tracks",
+        "setup-download",
+        "online"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [
+        "youtube.com",
+        "*.youtube.com",
+        "youtu.be",
+        "youtube-nocookie.com",
+        "*.youtube-nocookie.com"
+      ],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [
+        "youtube"
+      ],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "whisper",
@@ -17,7 +46,30 @@
       "author": "Palash",
       "kind": "plugin",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-whisper/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-whisper/main/latest.json",
+      "type": "speech",
+      "category": "Subtitle",
+      "capabilities": [
+        "speech-transcribe",
+        "model-catalogue",
+        "offline"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [
+        "speech",
+        "make-subtitles"
+      ],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "tinyasr",
@@ -47,7 +99,27 @@
       ],
       "minAppVersion": "0.1.15",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-piper/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-piper/main/latest.json",
+      "category": "AI",
+      "capabilities": [
+        "voice-speak",
+        "voice-catalogue",
+        "model-catalogue",
+        "offline"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [
+        "voice",
+        "read-aloud"
+      ],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "translate-online",
@@ -58,98 +130,328 @@
       "type": "translate",
       "minAppVersion": "0.1.15",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate/main/latest.json",
+      "category": "Translation",
+      "capabilities": [
+        "translate",
+        "batch-translate",
+        "online"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "es",
       "name": "Spanish dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/es/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/es/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "es"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "en",
       "name": "English dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/en/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/en/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "en"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "bn",
       "name": "Bangla dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/bn/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/bn/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "bn"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "en-bn",
       "name": "English to Bangla dictionary (offline)",
       "help": "English word meanings in Bangla, without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
       "minAppVersion": "0.1.14",
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/en-bn/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/en-bn/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "en"
+      ],
+      "definitionLanguage": "bn",
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "hi",
       "name": "Hindi dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/hi/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/hi/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "hi"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "ur",
       "name": "Urdu dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ur/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ur/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "ur"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "ja",
       "name": "Japanese dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ja/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ja/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "de",
       "name": "German dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/de/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/de/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "de"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "zh",
       "name": "Chinese dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/zh/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/zh/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "ar",
       "name": "Arabic dictionary (offline)",
       "help": "Word meanings without internet.",
       "author": "Palash",
-      "kind": "dictionary",
+      "kind": "dictionary-pack",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ar/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-dictionary-packs/main/packs/ar/latest.json",
+      "kindAliases": [
+        "dictionary"
+      ],
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "offline"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "translate-offline",
@@ -172,7 +474,23 @@
       ],
       "minAppVersion": "0.1.10",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate-offline/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate-offline/main/latest.json",
+      "category": "Translation",
+      "capabilities": [
+        "translate",
+        "model-catalogue",
+        "offline"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "context-ai",
@@ -183,7 +501,27 @@
       "type": "context",
       "minAppVersion": "0.1.13",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-context/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-context/main/latest.json",
+      "category": "AI",
+      "capabilities": [
+        "context-explain",
+        "online"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "user-api-key",
+        "userKey": true
+      },
+      "aliases": [
+        "context"
+      ],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.backup.local",
@@ -194,7 +532,26 @@
       "type": "backup",
       "minAppVersion": "0.1.13",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-local/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-local/main/latest.json",
+      "category": "Backup",
+      "capabilities": [
+        "backup",
+        "restore",
+        "file-export",
+        "file-import",
+        "offline"
+      ],
+      "languages": [],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.backup.google",
@@ -205,7 +562,26 @@
       "type": "backup",
       "minAppVersion": "0.1.13",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-google/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-google/main/latest.json",
+      "category": "Backup",
+      "capabilities": [
+        "backup",
+        "restore",
+        "online"
+      ],
+      "languages": [],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "provider": "google",
+        "token": "short-lived",
+        "type": "oauth",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.game.match",
@@ -216,7 +592,26 @@
       "type": "word-game",
       "minAppVersion": "0.1.13",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-match/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-match/main/latest.json",
+      "category": "Games",
+      "capabilities": [
+        "word-game",
+        "practice-game",
+        "offline"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.game.context-recall",
@@ -227,7 +622,26 @@
       "type": "word-game",
       "minAppVersion": "0.1.13",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-context-recall/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-context-recall/main/latest.json",
+      "category": "Games",
+      "capabilities": [
+        "word-game",
+        "practice-game",
+        "offline"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.game.example",
@@ -242,36 +656,90 @@
     },
     {
       "id": "org.langplayer.theme.tokyo-night",
-      "name": "Tokyo Night theme",
+      "name": "Tokyo Night",
       "help": "Tokyo Night colours and JetBrains Mono font. Colours and font only.",
       "author": "Palash",
       "kind": "plugin",
       "type": "theme",
       "minAppVersion": "0.1.15",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-tokyo-night/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-tokyo-night/main/latest.json",
+      "category": "Themes",
+      "capabilities": [
+        "theme"
+      ],
+      "languages": [],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [
+        "tokyo-night"
+      ],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.theme.catppuccin",
-      "name": "Catppuccin theme",
+      "name": "Catppuccin",
       "help": "Catppuccin colours and Inter font. Colours and font only.",
       "author": "Palash",
       "kind": "plugin",
       "type": "theme",
       "minAppVersion": "0.1.15",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-catppuccin/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-catppuccin/main/latest.json",
+      "category": "Themes",
+      "capabilities": [
+        "theme"
+      ],
+      "languages": [],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [
+        "catppuccin"
+      ],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.theme.glass",
-      "name": "Glass theme",
+      "name": "Glass",
       "help": "Clear liquid-glass colours and Inter font, in Light Glass and Dark Glass. Colours and font only.",
       "author": "Palash",
       "kind": "plugin",
       "type": "theme",
       "minAppVersion": "0.1.15",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-glass/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-glass/main/latest.json",
+      "category": "Themes",
+      "capabilities": [
+        "theme"
+      ],
+      "languages": [],
+      "hosts": [],
+      "setup": false,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [
+        "glass"
+      ],
+      "replaces": [
+        "org.langplayer.theme.tokyo-night:glass",
+        "org.langplayer.theme.catppuccin:glass"
+      ],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.subtitles.opensubtitles",
@@ -282,7 +750,28 @@
       "type": "subtitle-search",
       "minAppVersion": "0.1.15",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-opensubtitles/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-opensubtitles/main/latest.json",
+      "category": "Subtitle",
+      "capabilities": [
+        "subtitle-search",
+        "subtitle-download",
+        "quota",
+        "connection-test",
+        "online"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "included-app-key",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.dictionary.online",
@@ -293,7 +782,25 @@
       "type": "dictionary",
       "minAppVersion": "0.1.14",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-dictionary-online/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-dictionary-online/main/latest.json",
+      "category": "Dictionary",
+      "capabilities": [
+        "dictionary-lookup",
+        "online"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     },
     {
       "id": "org.langplayer.source.example",
@@ -348,7 +855,29 @@
       "type": "podcast",
       "minAppVersion": "0.1.14",
       "official": true,
-      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-podcast-rss/main/latest.json"
+      "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-podcast-rss/main/latest.json",
+      "category": "Video sources",
+      "capabilities": [
+        "podcast-source",
+        "rss-feed",
+        "online"
+      ],
+      "languages": [
+        "*"
+      ],
+      "hosts": [],
+      "hostPatterns": [
+        "*"
+      ],
+      "setup": true,
+      "authCapability": {
+        "type": "none",
+        "userKey": false
+      },
+      "aliases": [],
+      "replaces": [],
+      "manifestVersion": 2,
+      "settingsSchemaVersion": 2
     }
   ]
 }

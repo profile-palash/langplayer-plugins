@@ -58,6 +58,8 @@ class EntryTest(unittest.TestCase):
     def test_old_types_need_no_minimum(self):
         self.assertEqual(check.check_entry(entry()), [])
         self.assertEqual(check.check_entry(entry(kind="dictionary")), [])
+        self.assertEqual(check.check_entry(entry(kind="dictionary-pack", kindAliases=["dictionary"])), [])
+        self.assertTrue(check.check_entry(entry(kind="dictionary-pack")))
 
 
 class LatestTest(unittest.TestCase):
