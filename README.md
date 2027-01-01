@@ -11,3 +11,12 @@ This list is what LangPlayer shows in Settings → Add-ons. It is not built into
 5. A maintainer reviews and merges. Users then see it in the app and install with one tap.
 
 Only install add-ons you trust — plugins are programs that run on your computer. LangPlayer shows Official vs Community for every entry.
+
+## Pluggable add-on fields
+
+Official entries declare `category`, `capabilities`, `languages`,
+`hosts`, `setup`, `authCapability`, `aliases`/`replaces` and manifest /
+settings schema version 2, matching each add-on's `plugin.json`.
+Offline dictionary packs use kind `dictionary-pack` and keep the older
+`dictionary` kind in `kindAliases` so older LangPlayer versions can
+still recognise them. Example/template entries are unchanged.
