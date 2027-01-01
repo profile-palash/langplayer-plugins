@@ -17,6 +17,11 @@ Only install add-ons you trust — plugins are programs that run on your compute
 Official entries declare `category`, `capabilities`, `languages`,
 `hosts`, `setup`, `authCapability`, `aliases`/`replaces` and manifest /
 settings schema version 2, matching each add-on's `plugin.json`.
-Offline dictionary packs use kind `dictionary-pack` and keep the older
-`dictionary` kind in `kindAliases` so older LangPlayer versions can
-still recognise them. Example/template entries are unchanged.
+Offline dictionary packs keep kind `dictionary` for now: released
+LangPlayer versions (including v0.1.16) check that exact kind and do
+not read `kindAliases`, so publishing `dictionary-pack` before a
+desktop release that dual-reads both kinds would break pack install
+and grouping for current users. The `dictionary` entry stays in
+`kindAliases`, and `category`/`capabilities` stay declared, so the
+kind can flip to `dictionary-pack` once a dual-reading desktop is
+the released version. Example/template entries are unchanged.
