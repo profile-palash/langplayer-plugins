@@ -42,7 +42,7 @@
     {
       "id": "whisper",
       "name": "Make subtitles from speech",
-      "help": "Create subtitles on this computer when a video has none.",
+      "help": "Makes subtitles on this computer when a video has none.",
       "author": "Palash",
       "kind": "plugin",
       "official": true,
@@ -73,8 +73,8 @@
     },
     {
       "id": "tinyasr",
-      "name": "Make subtitles (TinyASR)",
-      "help": "Create subtitles on this computer when a video has none. Each language is a small download, then it works without internet.",
+      "name": "Make subtitles (small downloads)",
+      "help": "Makes subtitles on this computer when a video has none. Each language is a small download, then it works without internet.",
       "author": "Palash",
       "kind": "plugin",
       "type": "speech",
@@ -84,7 +84,7 @@
     },
     {
       "id": "piper",
-      "name": "Read aloud voice (Piper)",
+      "name": "Read aloud voice",
       "help": "Hear words and sentences in a natural voice, on this computer.",
       "author": "Palash",
       "kind": "plugin",
@@ -103,8 +103,8 @@
       "category": "AI",
       "capabilities": [
         "voice-speak",
-        "voice-catalogue",
-        "model-catalogue",
+        "downloadableVoices",
+        "downloadableModels",
         "offline"
       ],
       "hosts": [],
@@ -153,7 +153,7 @@
     },
     {
       "id": "es",
-      "name": "Spanish dictionary (offline)",
+      "name": "Spanish dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -183,7 +183,7 @@
     },
     {
       "id": "en",
-      "name": "English dictionary (offline)",
+      "name": "English dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -213,7 +213,7 @@
     },
     {
       "id": "bn",
-      "name": "Bangla dictionary (offline)",
+      "name": "Bangla dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -243,7 +243,7 @@
     },
     {
       "id": "en-bn",
-      "name": "English to Bangla dictionary (offline)",
+      "name": "English to Bangla dictionary (works without internet)",
       "help": "English word meanings in Bangla, without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -275,7 +275,7 @@
     },
     {
       "id": "hi",
-      "name": "Hindi dictionary (offline)",
+      "name": "Hindi dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -305,7 +305,7 @@
     },
     {
       "id": "ur",
-      "name": "Urdu dictionary (offline)",
+      "name": "Urdu dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -335,7 +335,7 @@
     },
     {
       "id": "ja",
-      "name": "Japanese dictionary (offline)",
+      "name": "Japanese dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -365,7 +365,7 @@
     },
     {
       "id": "de",
-      "name": "German dictionary (offline)",
+      "name": "German dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -395,7 +395,7 @@
     },
     {
       "id": "zh",
-      "name": "Chinese dictionary (offline)",
+      "name": "Chinese dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -425,7 +425,7 @@
     },
     {
       "id": "ar",
-      "name": "Arabic dictionary (offline)",
+      "name": "Arabic dictionary (works without internet)",
       "help": "Word meanings without internet.",
       "author": "Palash",
       "kind": "dictionary",
@@ -494,8 +494,8 @@
     },
     {
       "id": "context-ai",
-      "name": "Context AI",
-      "help": "Explain a word in its subtitle lines using an outside AI API.",
+      "name": "Word help (Context AI)",
+      "help": "Explain a word in its subtitle lines using an outside AI service.",
       "author": "Palash",
       "kind": "plugin",
       "type": "context",
@@ -526,7 +526,7 @@
     {
       "id": "org.langplayer.backup.local",
       "name": "Local backup",
-      "help": "Back up your saved words to a folder on this computer, and export or import a backup file.",
+      "help": "Back up your saved words to a folder on this computer, and save or load a backup file.",
       "author": "Palash",
       "kind": "plugin",
       "type": "backup",
@@ -744,7 +744,7 @@
     {
       "id": "org.langplayer.subtitles.opensubtitles",
       "name": "OpenSubtitles",
-      "help": "Find subtitles on OpenSubtitles. No key needed; downloads left today is shown in Installed plugins.",
+      "help": "Find subtitles on OpenSubtitles. No key needed; downloads left today is shown in Settings, under Subtitles.",
       "author": "Palash",
       "kind": "plugin",
       "type": "subtitle-search",
@@ -848,8 +848,8 @@
     },
     {
       "id": "org.langplayer.podcast.rss",
-      "name": "Podcast (RSS feed)",
-      "help": "Common podcasts ready with one tap, plus your own RSS feed. Search finds podcasts through Apple Podcasts; no key needed.",
+      "name": "Podcasts",
+      "help": "Common podcasts ready with one tap, plus your own podcast feed. Search finds podcasts through Apple Podcasts; no key needed.",
       "author": "Palash",
       "kind": "plugin",
       "type": "podcast",
