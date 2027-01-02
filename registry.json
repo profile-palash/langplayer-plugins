@@ -455,7 +455,7 @@
     },
     {
       "id": "translate-offline",
-      "name": "Offline translation",
+      "name": "Translation (works without internet)",
       "help": "Translate words and subtitle lines on this computer, without internet. Setup downloads about 160-190 MB once (English and Bengali); other languages download when first used.",
       "author": "Palash",
       "kind": "plugin",
