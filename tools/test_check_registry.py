@@ -55,6 +55,37 @@ class EntryTest(unittest.TestCase):
         self.assertTrue(check.check_entry(entry(minAppVersion="0.2")))
         self.assertTrue(check.check_entry(entry(minAppVersion="v0.2.0")))
 
+    def test_free_hidden_auto_install_flags(self):
+        # Absent means false; explicit true/false are both allowed,
+        # on any entry kind.
+        self.assertEqual(check.check_entry(entry()), [])
+        for kind in ("plugin", "dictionary"):
+            self.assertEqual(check.check_entry(entry(
+                kind=kind, free=True, hidden=True, autoInstall=True)), [])
+            self.assertEqual(check.check_entry(entry(
+                kind=kind, free=False, hidden=False, autoInstall=False)), [])
+        for key in ("free", "hidden", "autoInstall"):
+            for bad in ("true", 1, None):
+                self.assertTrue(
+                    check.check_entry(entry(**{key: bad})), (key, bad))
+
+    def test_only_online_dictionary_is_free_hidden_auto_install(self):
+        data = json.loads((ROOT / "registry.json").read_text())
+        flagged = [item["id"] for item in data["plugins"]
+                   if any(item.get(key) for key in
+                          ("free", "hidden", "autoInstall"))]
+        self.assertEqual(flagged, ["org.langplayer.dictionary.online"])
+        online = next(item for item in data["plugins"]
+                      if item["id"] == "org.langplayer.dictionary.online")
+        self.assertIs(online["free"], True)
+        self.assertIs(online["hidden"], True)
+        self.assertIs(online["autoInstall"], True)
+        # Offline dictionary packs carry none of the flags.
+        for item in data["plugins"]:
+            if item["kind"] in ("dictionary", "dictionary-pack"):
+                for key in ("free", "hidden", "autoInstall"):
+                    self.assertNotIn(key, item, item["id"])
+
     def test_old_types_need_no_minimum(self):
         self.assertEqual(check.check_entry(entry()), [])
         self.assertEqual(check.check_entry(entry(kind="dictionary")), [])

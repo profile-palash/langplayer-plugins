@@ -12,6 +12,24 @@ This list is what LangPlayer shows in Settings → Add-ons. It is not built into
 
 Only install add-ons you trust — plugins are programs that run on your computer. LangPlayer shows Official vs Community for every entry.
 
+## Free, hidden and auto-install flags
+
+Any entry may carry three optional boolean flags. Leaving a flag out
+means `false`, so existing entries need no change:
+
+- `free`: usable without Pro.
+- `hidden`: not shown in the Settings → Add-ons list.
+- `autoInstall`: LangPlayer installs it by itself, without the user
+  tapping Install.
+
+Each flag, when present, must be `true` or `false`; the checks reject
+anything else. These registry flags are hints for the app list only:
+whether an add-on is really free is decided by the server's signed
+catalog, so editing this file alone can never make a Pro add-on free. Currently only the online dictionary
+(`org.langplayer.dictionary.online`) sets all three, so word lookup
+works for everyone with nothing to install. Offline dictionary packs
+set none of them: they stay visible add-ons like the rest.
+
 ## Pluggable add-on fields
 
 Official entries declare `category`, `capabilities`, `languages`,
