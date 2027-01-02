@@ -782,6 +782,9 @@
       "type": "dictionary",
       "minAppVersion": "0.1.14",
       "official": true,
+      "free": true,
+      "hidden": true,
+      "autoInstall": true,
       "latestUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-dictionary-online/main/latest.json",
       "category": "Dictionary",
       "capabilities": [

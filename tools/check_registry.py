@@ -4,6 +4,10 @@
 Checks, offline:
   * shape: id/name/help/author/kind/latestUrl present, ids unique,
     kind is plugin|dictionary-pack (dictionary alias), latestUrl is HTTPS;
+  * optional boolean flags free/hidden/autoInstall: when present each
+    must be true or false; absent means false. free = usable without
+    Pro, hidden = not shown in the Add-ons list, autoInstall = the app
+    installs it by itself;
   * minAppVersion, when present, is a plain x.y.z version. Add-on types
     the released v0.1.9 app cannot load (voice, translate, context)
     MUST carry one, and it must be newer than 0.1.9, so old app
@@ -67,6 +71,9 @@ def check_entry(entry):
         errors.append(f"{label}: latestUrl must be https")
     if "official" in entry and not isinstance(entry["official"], bool):
         errors.append(f"{label}: official must be true or false")
+    for key in ("free", "hidden", "autoInstall"):
+        if key in entry and not isinstance(entry[key], bool):
+            errors.append(f"{label}: {key} must be true or false")
     if "languages" in entry and not (
         isinstance(entry["languages"], list)
         and all(isinstance(lang, str) and lang for lang in entry["languages"])
